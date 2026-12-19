@@ -1,0 +1,33 @@
+# Local Python environment and credentials
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+.cache/
+
+# Downloaded weights and local inference runs
+*.tgz
+*.tar.gz
+*.safetensors
+models/
+runs/
+
+# Original exports and intermediate datasets
+/BharatSupport-reviewed.csv
+/BharatSupport-v1.csv
+/hindi_eng_support_intent.csv
+/hindi_eng_support_intent (augmented).csv
+/V2 model.csv
+/review-log.csv
+
+# Pilot work and superseded results
+/pilot-prompts.csv
+/predictions.csv
+/prepare_pilot.py
+/score.py
+/audit_augmentation.py
+/results/v1/
+
+# Private submission draft
+/SUBMISSION.md

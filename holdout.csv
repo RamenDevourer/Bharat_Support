@@ -1,0 +1,61 @@
+id,language,message,expected
+01,en,"The courier was on time. Why does my receipt show a late fee?",billing
+02,en,"Please split the invoice between our two cost centres.",billing
+03,en,"The return is closed and the credit note is issued. Where is the money?",billing
+04,en,"The bank shows a hold even though I abandoned my basket.",billing
+05,mixed,"Login ho gaya thanks. Ab batao 799 ki jagah 899 kaise hua?",billing
+06,mixed,"COD tha aur bhai ne cash bhi diya. Fir wallet se kyu gaya?",billing
+07,mixed,"EMI ki pehli kist ka record chahiye tax ke liye",billing
+08,mixed,"Exchange nahi chahiye. Bas jo extra packing ke liye liya tha wo lautao.",billing
+09,hi,"कुल रकम में एक ही चीज़ का दाम दो जगह जुड़ा है।",billing
+10,hi,"सामान लौटाए पंद्रह दिन हुए। पैसे भेजने की मंज़ूरी मिल गई थी पर खाते में कुछ नहीं आया।",billing
+11,hi,"दुकान के नाम से पक्का बिल चाहिए।",billing
+12,hi,"बैंक से रकम निकल गई लेकिन खरीद पूरी नहीं हुई। दोबारा भुगतान करूँ?",billing
+13,en,"The photo proving dropoff shows a different front door.",delivery
+14,en,"Can the driver leave it with the florist downstairs while I am out?",delivery
+15,en,"The card issue is sorted. Is the replacement actually on its way?",delivery
+16,en,"I got carton one of three. Are the others travelling separately?",delivery
+17,mixed,"Pin galat nahi hai. Rider ko bolo back gate se aaye.",delivery
+18,mixed,"Meri train 4 baje hai yaar parcel usse pehle mil payega?",delivery
+19,mixed,"Refund ki baat nahi kar raha. AWB number do.",delivery
+20,mixed,"Subah se map pe van ek hi jagah hai. Kab tak wait karu?",delivery
+21,hi,"घर का दरवाज़ा बंद हो तो सामान ऊपर वाली मंज़िल पर दे देना।",delivery
+22,hi,"कल मैं पूरे दिन घर था। यह क्यों लिखा है कि कोई मिला नहीं?",delivery
+23,hi,"पैसे दे चुका हूँ। सामान डाक से आएगा या आपकी गाड़ी से?",delivery
+24,hi,"मेरे शहर पहुँचकर भी डिब्बा वापस क्यों भेज दिया गया?",delivery
+25,en,"The parcel arrived early but the lid won't screw onto the jar. Can I swap it?",return
+26,en,"The listing promised cotton and this is polyester. How do I send it back?",return
+27,en,"I ordered the paperback and got an audiobook voucher instead.",return
+28,en,"Could you collect the faulty unit when you bring the new one?",return
+29,mixed,"Papa ko design nahi jama. Dusre design se replace ho skta?",return
+30,mixed,"OTP mil gaya tha but pickup wale ne item lene se mana kar diya",return
+31,mixed,"Bill mere paas hai par serial number match nahi kar raha. Defective unit wapas leni hogi.",return
+32,mixed,"Phone mangaya tha dabbe mein calculator nikla!",return
+33,hi,"सामान सही सलामत है पर अब ज़रूरत नहीं है। इसे किस पते पर वापस भेजूँ?",return
+34,hi,"कुर्ती की सिलाई पहली बार पहनते ही खुल गई। नई चाहिए।",return
+35,hi,"नीली चादर के बदले लाल मिली। बदलने की आखिरी तारीख क्या है?",return
+36,hi,"टूटी कुर्सी लेने आए थे पर रसीद माँग रहे थे। अब वापसी कैसे होगी?",return
+37,en,"My order history lives under a dead email. How can I regain access?",account
+38,en,"Please revoke all active sessions except this one.",account
+39,en,"I can browse fine but signing in sends me right back to the welcome page.",account
+40,en,"How do I remove my saved profile from the family computer?",account
+41,mixed,"Parcel ka nahi login wala code resend karo",account
+42,mixed,"Password bhul gya aur recovery email bhi yaad nhi",account
+43,mixed,"Kisi aur ki DP dikh rahi mere profile pe. Mera account secure karo.",account
+44,mixed,"Email pe link aaya but new password set karte hi invalid token bolta",account
+45,hi,"पुराना फ़ोन चोरी हो गया। वहाँ से मेरा खाता बंद कर दीजिए ताकि कोई खोल न सके।",account
+46,hi,"शादी के बाद उपनाम बदलना है। मेरी जानकारी कहाँ सुधारूँ?",account
+47,hi,"पहचान की पुष्टि होते ही फिर से प्रवेश करने को कहता है।",account
+48,hi,"मेरा नंबर पहले से किसी और के खाते में जुड़ा है। अपना खाता कैसे बनाऊँ?",account
+49,en,"I followed the steps in your last reply. Same result.",clarify
+50,en,"I need two things equally urgently. Unlock my profile and correct the tax on my receipt.",clarify
+51,en,"Is it too late to switch?",clarify
+52,en,"Why did I get that notification at midnight?",clarify
+53,mixed,"Bhai order 553 ke baare me ek baat puchni thi",clarify
+54,mixed,"Screenshot attach kar diya ab pls batao kya galat hai",clarify
+55,mixed,"Na payment ka issue hai na parcel ka. Help karoge?",clarify
+56,mixed,"Ek taraf login locked hai aur dusri taraf wrong item mila. Dono equal priority pe dekho.",clarify
+57,hi,"जो पिछली बार किया था वही फिर कर दीजिए।",clarify
+58,hi,"क्या इसके लिए अलग से कुछ करना पड़ेगा?",clarify
+59,hi,"मैंने गलती से हाँ दबा दिया। अब क्या होगा?",clarify
+60,hi,"आपके दो लोगों ने अलग अलग बात कही। किसकी मानूँ?",clarify

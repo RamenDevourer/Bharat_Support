@@ -1,0 +1,293 @@
+{
+  "base": {
+    "n": 60,
+    "accuracy": 0.48333333333333334,
+    "macro_f1": 0.47186013986013986,
+    "invalid_rate": 0.0,
+    "per_label": {
+      "billing": {
+        "precision": 0.5384615384615384,
+        "recall": 0.5833333333333334,
+        "f1": 0.56,
+        "support": 12
+      },
+      "delivery": {
+        "precision": 1.0,
+        "recall": 0.08333333333333333,
+        "f1": 0.15384615384615385,
+        "support": 12
+      },
+      "return": {
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454,
+        "support": 12
+      },
+      "account": {
+        "precision": 0.875,
+        "recall": 0.5833333333333334,
+        "f1": 0.7,
+        "support": 12
+      },
+      "clarify": {
+        "precision": 0.2857142857142857,
+        "recall": 0.6666666666666666,
+        "f1": 0.4,
+        "support": 12
+      }
+    },
+    "by_language": {
+      "en": {
+        "correct": 13,
+        "total": 20,
+        "accuracy": 0.65
+      },
+      "mixed": {
+        "correct": 5,
+        "total": 20,
+        "accuracy": 0.25
+      },
+      "hi": {
+        "correct": 11,
+        "total": 20,
+        "accuracy": 0.55
+      }
+    },
+    "confusion": {
+      "billing": {
+        "billing": 7,
+        "delivery": 0,
+        "return": 1,
+        "account": 1,
+        "clarify": 3,
+        "invalid": 0
+      },
+      "delivery": {
+        "billing": 2,
+        "delivery": 1,
+        "return": 1,
+        "account": 0,
+        "clarify": 8,
+        "invalid": 0
+      },
+      "return": {
+        "billing": 1,
+        "delivery": 0,
+        "return": 6,
+        "account": 0,
+        "clarify": 5,
+        "invalid": 0
+      },
+      "account": {
+        "billing": 0,
+        "delivery": 0,
+        "return": 1,
+        "account": 7,
+        "clarify": 4,
+        "invalid": 0
+      },
+      "clarify": {
+        "billing": 3,
+        "delivery": 0,
+        "return": 1,
+        "account": 0,
+        "clarify": 8,
+        "invalid": 0
+      }
+    }
+  },
+  "v1": {
+    "n": 60,
+    "accuracy": 0.7,
+    "macro_f1": 0.6957142857142857,
+    "invalid_rate": 0.0,
+    "per_label": {
+      "billing": {
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75,
+        "support": 12
+      },
+      "delivery": {
+        "precision": 0.8888888888888888,
+        "recall": 0.6666666666666666,
+        "f1": 0.7619047619047619,
+        "support": 12
+      },
+      "return": {
+        "precision": 0.5555555555555556,
+        "recall": 0.8333333333333334,
+        "f1": 0.6666666666666666,
+        "support": 12
+      },
+      "account": {
+        "precision": 0.7692307692307693,
+        "recall": 0.8333333333333334,
+        "f1": 0.8,
+        "support": 12
+      },
+      "clarify": {
+        "precision": 0.625,
+        "recall": 0.4166666666666667,
+        "f1": 0.5,
+        "support": 12
+      }
+    },
+    "by_language": {
+      "en": {
+        "correct": 16,
+        "total": 20,
+        "accuracy": 0.8
+      },
+      "mixed": {
+        "correct": 10,
+        "total": 20,
+        "accuracy": 0.5
+      },
+      "hi": {
+        "correct": 16,
+        "total": 20,
+        "accuracy": 0.8
+      }
+    },
+    "confusion": {
+      "billing": {
+        "billing": 9,
+        "delivery": 0,
+        "return": 1,
+        "account": 1,
+        "clarify": 1,
+        "invalid": 0
+      },
+      "delivery": {
+        "billing": 2,
+        "delivery": 8,
+        "return": 2,
+        "account": 0,
+        "clarify": 0,
+        "invalid": 0
+      },
+      "return": {
+        "billing": 0,
+        "delivery": 1,
+        "return": 10,
+        "account": 0,
+        "clarify": 1,
+        "invalid": 0
+      },
+      "account": {
+        "billing": 0,
+        "delivery": 0,
+        "return": 1,
+        "account": 10,
+        "clarify": 1,
+        "invalid": 0
+      },
+      "clarify": {
+        "billing": 1,
+        "delivery": 0,
+        "return": 4,
+        "account": 2,
+        "clarify": 5,
+        "invalid": 0
+      }
+    }
+  },
+  "v2": {
+    "n": 60,
+    "accuracy": 0.7666666666666667,
+    "macro_f1": 0.7630418856505814,
+    "invalid_rate": 0.0,
+    "per_label": {
+      "billing": {
+        "precision": 0.8181818181818182,
+        "recall": 0.75,
+        "f1": 0.782608695652174,
+        "support": 12
+      },
+      "delivery": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 12
+      },
+      "return": {
+        "precision": 0.7692307692307693,
+        "recall": 0.8333333333333334,
+        "f1": 0.8,
+        "support": 12
+      },
+      "account": {
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1": 0.9230769230769231,
+        "support": 12
+      },
+      "clarify": {
+        "precision": 0.5625,
+        "recall": 0.75,
+        "f1": 0.6428571428571429,
+        "support": 12
+      }
+    },
+    "by_language": {
+      "en": {
+        "correct": 15,
+        "total": 20,
+        "accuracy": 0.75
+      },
+      "mixed": {
+        "correct": 13,
+        "total": 20,
+        "accuracy": 0.65
+      },
+      "hi": {
+        "correct": 18,
+        "total": 20,
+        "accuracy": 0.9
+      }
+    },
+    "confusion": {
+      "billing": {
+        "billing": 9,
+        "delivery": 0,
+        "return": 1,
+        "account": 1,
+        "clarify": 1,
+        "invalid": 0
+      },
+      "delivery": {
+        "billing": 1,
+        "delivery": 6,
+        "return": 1,
+        "account": 0,
+        "clarify": 4,
+        "invalid": 0
+      },
+      "return": {
+        "billing": 0,
+        "delivery": 0,
+        "return": 10,
+        "account": 0,
+        "clarify": 2,
+        "invalid": 0
+      },
+      "account": {
+        "billing": 0,
+        "delivery": 0,
+        "return": 0,
+        "account": 12,
+        "clarify": 0,
+        "invalid": 0
+      },
+      "clarify": {
+        "billing": 1,
+        "delivery": 0,
+        "return": 1,
+        "account": 1,
+        "clarify": 9,
+        "invalid": 0
+      }
+    }
+  }
+}

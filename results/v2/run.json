@@ -1,0 +1,33 @@
+{
+  "base": "Qwen/Qwen3.5-2B",
+  "revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "test_sha256": "39e151927df5754d41c5c066da3a1e7ef0db1a38dec12fc46b7c8a507cf75cce",
+  "instruction": "Classify the main request. Reply with exactly one lowercase label: billing (payments, invoices or pending refunds), delivery (shipping or missing parcels), return (returns, exchanges, wrong or damaged items), account (profile or login), or clarify (insufficient detail or no single primary request). Customer message: ",
+  "torch": "2.16.0+cpu",
+  "transformers": "5.27.1",
+  "peft": "0.22.0",
+  "device": "cpu",
+  "dtype": "torch.bfloat16",
+  "batch": 12,
+  "max_new_tokens": 12,
+  "do_sample": false,
+  "enable_thinking": false,
+  "adapters": {
+    "v1": {
+      "base": "togethercomputer/Qwen3.5-2B",
+      "rank": 32,
+      "alpha": 64,
+      "sha256": "06512de953c8fabee2fb9c02202ced98077d72e6409939dcce3c6ae63898613c"
+    },
+    "v2": {
+      "base": "togethercomputer/Qwen3.5-2B",
+      "rank": 16,
+      "alpha": 32,
+      "sha256": "9f8245e1bb4986d930492e160b7fcd58808b09d6756554c6d689c22bf7cd1c48"
+    }
+  },
+  "reused_predictions": [
+    "base",
+    "v1"
+  ]
+}

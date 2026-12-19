@@ -1,0 +1,16 @@
+id,message,expected
+1,"Paise do baar kat gaye for the same order",billing
+2,"Kal tak parcel chahiye tha, abhi bhi in transit hai",delivery
+3,"The shoes fit fine but I changed my mind. Can I send them back?",return
+4,"My reset link expires the second I tap it",account
+5,"Order ka issue hai, please call",clarify
+6,"I can log in now. Where do I find my GST invoice?",billing
+7,"Return nahi karna, bas tracking link bhejo",delivery
+8,"Received a cracked mug. Pickup arrange kar do",return
+9,"Payment karna hai but login OTP nahi aa raha",account
+10,"It still hasn't worked since yesterday",clarify
+11,"My return was accepted last week. Where is the promised refund?",billing
+12,"App says delivered but nobody in the building got it",delivery
+13,"Size M ki jagah L exchange ho sakta hai?",return
+14,"New phone, same number. How can I get back into my profile?",account
+15,"Can you change it before tomorrow?",clarify
