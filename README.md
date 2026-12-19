@@ -7,7 +7,7 @@
 
 See the [model card and inference example](MODEL_CARD.md) and [independent evaluation](results/v2/report.md).
 
-BharatSupport routes English, Hindi and Hinglish e-commerce support messages to one of five queues. The experiment asks how a general-purpose Qwen model and two Adaption LoRA adapters handle the same requests, especially when the customer mentions several issues.
+BharatSupport routes e-commerce support messages in English, Hindi and Hinglish to one of 5 queues. The project compares a general purpose Qwen model with two Adaption LoRA adapters, focusing on how they handle messages containing multiple issues.
 
 > “Login ho gaya thanks. Ab batao 799 ki jagah 899 kaise hua?” → `billing`
 >
@@ -23,7 +23,7 @@ BharatSupport routes English, Hindi and Hinglish e-commerce support messages to 
 | `account` | Login, identity verification or profile access |
 | `clarify` | Too little information or several equally urgent requests |
 
-The expected response is one lowercase label. The classifier routes tickets only. It cannot verify payments, issue refunds or change accounts.
+The expected response is one lowercase label. The classifier only routes tickets, it cannot verify payments, issue refunds nor change accounts.
 
 ## Experiments on Adaption
 
@@ -41,13 +41,13 @@ Both runs used supervised LoRA training with Qwen3.5-2B. AutoScientist proposed 
 | V1 | 1 / 16 / 32 | 6 / 32 / 64 | 150 |
 | V2 | 4 / 32 / 64 | 2 / 16 / 32 | 42 |
 
-Because both the training data and the recipes changed, the comparison cannot isolate the effect of data quality.
+Since both the training data and configurations changed, we cannot attribute the improvement to data quality alone.
 
 ### How the data changed
 
 1. Adaption Invent generated [100 initial rows](BharatSupport-v1.csv). Billing appeared 35 times and account only nine times.
 2. [Review](prepare_pilot.py) retained 53 rows, corrected six labels and replaced 41 rows with synthetic examples. See the [row log](review-log.csv). [Prompt export](export_prompts.py) adds the same instructions used at evaluation.
-3. V1 needed 1,000 rows. In the downloaded expansion, none of the 900 added completions matched a single allowed label. The raw third-party expansion and model archives are excluded from Git.
+3. To reach 1,000 rows for V1, we used the platform's data expansion. However, none of the 900 added completions matched a single allowed label. The raw third party expansion and model archives are excluded from Git.
 4. [V2 generation](build_v2.py) combines the 100 examples with 180 hand-written patterns and five slot values per pattern. The resulting [training CSV](BharatSupport-v2-train.csv) has 200 rows per label. Wording repeats across slot variants. Several examples mix scripts and should receive native-speaker review before deployment.
 
 Regenerate the training CSVs from the project root in order with `python prepare_pilot.py`, `python export_prompts.py`, then `python build_v2.py`. These commands overwrite generated files.
@@ -94,7 +94,7 @@ Supply the actual Adaption archive paths or local PEFT adapter folders. Omit eit
 - To score externally generated responses, create a UTF-8 CSV with `id,prediction` using the exact IDs including leading zeros. Run `python evaluate.py --score answers.csv`. Duplicate, missing and unknown IDs are rejected.
 - [Report generation](report.py) writes `report.md` inside the run folder. It lists corrected and newly missed IDs by language, plus a confusion table for each model. Review it and copy the completed report to a tracked results directory for publication. The local `runs/` folder also contains weights and is intentionally ignored.
 
-This is a small balanced diagnostic benchmark. It does not estimate real-world ticket frequencies or establish state-of-the-art performance. For future work, freeze a new human-reviewed set before tuning further.
+This is a small balanced diagnostic benchmark. It does not estimate real world ticket frequencies or establish state-of-the-art performance. For future work, freeze a new human-reviewed set before tuning further.
 
 ## Release status
 
